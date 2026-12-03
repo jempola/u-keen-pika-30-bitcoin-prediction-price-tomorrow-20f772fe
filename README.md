@@ -1,11 +1,13 @@
 # Bitcoin Prediction Price Tomorrow
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe)
+[![make.fun · u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe](https://make.fun/badge/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe.svg)](https://make.fun/bounty/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe)
+[![rank](https://make.fun/badge/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe/jempola/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe/rank.svg)](https://make.fun/bounty/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe)
+[![reward](https://make.fun/badge/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe/jempola/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe/reward.svg)](https://make.fun/bounty/u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe)
 
-One short Bitcoin price forecast for the close of **6 December 2026** (the
-day after entries close): a specific price in USD plus the reasoning behind
-it. Built for make.fun's Bitcoin Prediction Price Tomorrow bounty ($2 in
-USDC, winner takes all).
+A single, definite Bitcoin price call for the close of **6 December 2026**
+(the day after entries close): one exact price in USD, the market logic
+behind it, and the level that would prove it wrong. Built for make.fun's
+Bitcoin Prediction Price Tomorrow bounty ($2 in USDC, winner takes all).
 
 ## The forecast
 
@@ -31,8 +33,8 @@ cat /tmp/out/entry.txt
   $52,000) after US agencies and tech firms urged a faster move to
   post-quantum cryptography, on top of ETF outflows and uncertainty over the
   Fed's 9 December rate decision.
-- **The floor:** $52,000 held — the lowest since August 2024 — so the
-  panic leg looks exhausted rather than the start of a free fall.
+- **The floor:** $52,000 held — the lowest print since August 2024 — so the
+  panic leg looks spent rather than the start of a free fall.
 - **The arithmetic:** a one-third retrace of the $7,500 drop is $2,500,
   and $52,000 + $2,500 = $54,500. That is the number, not a range.
 - **The risk:** if $52,000 breaks on fresh headlines, $48,000 follows; if
